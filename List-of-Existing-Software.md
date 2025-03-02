@@ -100,7 +100,7 @@
 * License: AGPLv3
 * Conventions: Munich Furs
 
-## [Radio Inventory Tracking System](https://github.com/drahamim/invenflask)
+## [Convention Radio Asset Manager](https://github.com/drahamim/ConRAM)
 * Type: Backend, Frontend
 * Technology: Python, Flask
 * License: ?
