@@ -94,7 +94,7 @@
 * License: MIT
 * Conventions: EF
 
-## [Snipe](https://github.com/snipe/snipe-it)
+## [Snipe-IT](https://github.com/snipe/snipe-it)
 * Type: Frontend, Backend
 * Technology: PHP, Laravel, JS/jQuery
 * License: AGPLv3
