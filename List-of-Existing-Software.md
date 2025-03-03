@@ -4,7 +4,7 @@
 * Technology: TypeScript, React
 * License: proprietary
 * Deployment Style: Hosted
-* Conventions: MP, BLFC, WPAFW, Furvana
+* Conventions: Megaplex, BLFC, WPAFW, Furvana
 
 
 ## [Convention Master](https://civetsolutions.com/home)
@@ -101,7 +101,7 @@
 * Type: Frontend, Backend
 * Technology: PHP, Laravel, JS/jQuery
 * License: AGPLv3
-* Conventions: Munich Furs
+* Conventions: Munich Furs, Megaplex
 
 ## [Convention Radio Asset Manager](https://github.com/drahamim/ConRAM)
 * Type: Backend, Frontend
