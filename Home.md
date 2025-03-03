@@ -3,3 +3,4 @@ Welcome to the wiki! Feel free to add new pages for link collections and other r
 # Table of Contents
 
 ## [[List of Existing Software]]
+## [[Project Ideas]]
