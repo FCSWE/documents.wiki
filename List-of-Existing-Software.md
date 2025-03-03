@@ -24,7 +24,7 @@
 * Conventions: MFF
 
 ## [Ulvomo](https://github.com/SampsaKaskela/ulvomo-copy)
-* Technology: React, Typescript
+* Technology: Java, React, Typescript
 * License: proprietary (linked repo is copy and not actual working repo)
 * Conventions: Finfur Animus
 
