@@ -23,6 +23,11 @@
 * License: AGPL
 * Conventions: MFF
 
+## [Ulvomo](https://github.com/SampsaKaskela/ulvomo-copy)
+* Technology: React, Typescript
+* License: proprietary (linked repo is copy and not actual working repo)
+* Conventions: Finfur Animus
+
 # Attendee Management / Registration
 
 ## BFC In Person System
