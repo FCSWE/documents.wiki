@@ -3,11 +3,14 @@
 ## [Convention Cat](https://concat.app/)
 * Technology: TypeScript, React
 * License: proprietary
+* Deployment Style: Hosted
 * Conventions: MP, BLFC, WPAFW, Furvana
+
 
 ## [Convention Master](https://civetsolutions.com/home)
 * Technology: PHP
-* License: proprietary
+* License: proprietary (shared source with NDA)
+* Deployment Style: On Prem or Hosted
 * Conventions: RAIn events, Arisia, VF, VPE, FT, Norwescon, TFF/TFS, LSFC, SF, Canfurence, TTFC, Eufuria, PAWcon, AFC, + a few others; [Outdated List](https://en.wikifur.com/wiki/Convention_Master) 
 
 ## [Recess](https://www.recess.run/)
