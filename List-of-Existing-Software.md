@@ -109,6 +109,12 @@
 * License: ?
 * Conventions: TFF, FanimeCon, others
 
+## [EF TeleCom Device Management System](https://github.com/eurofurence/ef-telecommunication-device-management-system)
+* Type: Backend, Frontend
+* Technology: Python, Django, Vue
+* License: GPL3
+* Conventions: EF
+
 # Mobile App
 
 ## [EF Mobile App](https://github.com/eurofurence/ef-app_react-native)
