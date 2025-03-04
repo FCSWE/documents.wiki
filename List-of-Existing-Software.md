@@ -1,5 +1,12 @@
 # All-in-one Systems
 
+## [APIS EventManager](https://github.com/furthemore/APIS) (pronounced APE-iss)
+* Technology: Python, Django, PostgreSQL, Typescript, React
+* License: GPL-3.0
+* Deployment: Hosted
+* Conventions: Furpocalypse, FurTheMore
+
+
 ## [Convention Cat](https://concat.app/)
 * Technology: TypeScript, React
 * License: proprietary
@@ -106,7 +113,7 @@
 * Type: Frontend, Backend
 * Technology: PHP, Laravel, JS/jQuery
 * License: AGPLv3
-* Conventions: Munich Furs, Megaplex
+* Conventions: Furpocalypse, Megaplex, Munich Furs
 
 ## [Convention Radio Asset Manager](https://github.com/drahamim/ConRAM)
 * Type: Backend, Frontend
