@@ -200,7 +200,8 @@
 
 ## [LASSIE](https://wiki.furcom.org/bin/view/L.A.S.S.I.E.)
 * Type: Backend, Frontend
-* License: proprietary
+* License: Proprietary
+* Conventions: EF, NFC
 
 # OnSite Navigation
 
