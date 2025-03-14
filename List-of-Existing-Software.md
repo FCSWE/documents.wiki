@@ -186,6 +186,16 @@
 * Technology: JSON
 * License: MIT
 
+## [Sessionize](https://sessionize.com/)
+* Type: Frontend, Backend
+* Technology: JSON/XML
+* License: Proprietary
+
+## [Indico](https://getindico.io)
+* Type: Frontend, Backend
+* Technology: Python
+* License: MIT
+
 # Dispatch System
 
 ## [LASSIE](https://wiki.furcom.org/bin/view/L.A.S.S.I.E.)
