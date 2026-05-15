@@ -11,7 +11,7 @@
 * Technology: TypeScript, React
 * License: proprietary
 * Deployment Style: Hosted
-* Conventions: Megaplex, BLFC, WPAFW, Furvana
+* Conventions: Megaplex, BLFC, WPAFW, Furvana, Anthrocon, Furlingame, Further Confusion
 
 
 ## [Convention Master](https://civetsolutions.com/home)
